@@ -170,7 +170,7 @@ ul {
         top: 100%;
         right: 0;
         width: 75%;
-        z-index: 1;
+        z-index: 10;
         border-radius: 0 0 50px 0;
         background-color: #054a6573;
         background: linear-gradient(
@@ -248,12 +248,6 @@ ul {
         background-position: center;
         background-size: 100% 100%;
         animation: change-background 30s linear infinite;
-    }
-}
-@media (max-width:991px) {
-    .header , .header .container {
-        height: 75px;
-        font-size: 20px;
     }
 }
 @keyframes change-background {
